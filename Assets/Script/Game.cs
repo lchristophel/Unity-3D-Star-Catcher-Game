@@ -57,6 +57,6 @@ public class Game : MonoBehaviour
 
     void ResetStar()
     {
-        star.position = new Vector3(Random.Range(-4f, 4f), star.position.y, star.position.z);
+        star.position = new Vector3(Random.Range(-4f, 4f), 6f, star.position.z);
     }
 }
