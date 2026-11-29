@@ -27,7 +27,7 @@ public class Game : MonoBehaviour
         {
             XPlayerPosition -= speed * Time.deltaTime;
         }
-        // Si Foncion mathématique Clamp pour limiter la position de l'étoile entre -4 et 4
+        // Si Fonction mathématique Clamp pour limiter la position de l'étoile entre -4 et 4
         XPlayerPosition = Mathf.Clamp(XPlayerPosition, -4f, 4f);
         // Alors obligation de mettre à jour la position de l'étoile avec la nouvelle position X
         transform.position = new Vector3(XPlayerPosition, transform.position.y, transform.position.z);
