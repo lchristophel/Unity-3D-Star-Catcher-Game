@@ -3,7 +3,7 @@ using UnityEngine;
 public class Game : MonoBehaviour
 {
     [SerializeField] private float speed = 6f;
-    [SerializeField] private transform star;
+    [SerializeField] private Transform star;
     [SerializeField] private float fallSpeed = 3f;
     [SerializeField] private float speedUp = 0.5f;
     [SerializeField] private float lives = 5f;
