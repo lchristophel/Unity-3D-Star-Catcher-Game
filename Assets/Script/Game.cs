@@ -16,21 +16,21 @@ public class Game : MonoBehaviour
 
     void Update()
     {
-        float XStarPosition = transform.position.x;
+        float XPlayerPosition = transform.position.x;
 
         if (Input.GetKey(KeyCode.RightArrow))
         {
-            XStarPosition += speed * Time.deltaTime;
+            XPlayerPosition += speed * Time.deltaTime;
         }
 
         if (Input.GetKey(KeyCode.LeftArrow))
         {
-            XStarPosition -= speed * Time.deltaTime;
+            XPlayerPosition -= speed * Time.deltaTime;
         }
         // Si Foncion mathématique Clamp pour limiter la position de l'étoile entre -4 et 4
-        XStarPosition = Mathf.Clamp(XStarPosition, -4f, 4f);
+        XPlayerPosition = Mathf.Clamp(XPlayerPosition, -4f, 4f);
         // Alors obligation de mettre à jour la position de l'étoile avec la nouvelle position X
-        star.position = new Vector3(XStarPosition, star.position.y, star.position.z);
+        transform.position = new Vector3(XPlayerPosition, transform.position.y, transform.position.z);
 
         star.position += Vector3.down * fallSpeed * Time.deltaTime;
 
